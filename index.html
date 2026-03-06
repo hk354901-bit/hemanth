@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registraton Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class ="container">
+    <h2>Registration Form</h2>
+    <form id="registrationForm">
+    <label>Full Name:</label>
+    <input type="text" id="name" placeholder="enter your name">
+    <br>
+    <label>Email:</label>
+    <input type="text" id="email" placeholder="Enter your email"><br>
+    <label>Password:</label>
+    <input type="password" id="enter Password" placeholder="enter Password"><br>
+    <label>confirmpassword:</label>
+    <input type="password" id="confirmpassword" placeholder="confirmpassword"><br>
+    <label>Gender</label>
+    <div class="gender">
+    <input type="radio" name="gender">Male
+    <input type="radio" name="gender">Female
+    </div>
+    <br>
+    <label>Course</label>
+    <select id="Course:">
+    <option>Select course</option><br>
+    <option>MBA</option>
+    <option>BCA</option>
+    <option>BBA</option>
+    <option>B.tech</option><br>
+    </select><br>
+    <label>State</label>
+    <select id="State:">
+    <option>select State</option>
+    <option>Ap</option>
+    <option>telangana</option>
+    <option>karnataka</option>
+    <option>Assam</option>
+    </select>
+    <button type="submit">Register</button>
+    <p id="message"></p>
+    </form>
+    </div>
+</body>
+</html>
